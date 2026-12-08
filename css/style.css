@@ -986,3 +986,39 @@ html[data-bs-theme="dark"] footer {
         font-size: 16px;
     }
 }
+
+/* Keep footer at the bottom of short pages */
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Treatment card information */
+.card-description {
+    color: var(--espresso);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.card-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    color: var(--espresso);
+    font-size: 14px;
+}
+
+.card-info strong {
+    font-size: 16px;
+}

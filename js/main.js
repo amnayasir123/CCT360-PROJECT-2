@@ -1,5 +1,5 @@
 
-// Find the treatment card container
+//Find the treatment card container
 const serviceList = document.querySelector("#serviceList");
 
 // Find the saved counter
@@ -17,8 +17,17 @@ function displayServices() {
                     <img src="${service.image}" alt="${service.title}">
 
                     <div class="card-body">
-                        <h3 class="card-title">${service.title}</h3>
+                    <h3 class="card-title">${service.title}</h3>
 
+                    <p class="card-description">${service.description}</p>
+
+                    <div class="card-info">
+
+                    <span>${service.duration}</span>
+
+                    <strong>$${service.price}</strong>
+                    </div>
+                    
                         <div class="card-actions">
                             <a href="detail.html" class="btn">Details</a>
 
