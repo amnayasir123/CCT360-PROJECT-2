@@ -8,43 +8,45 @@ const savedCount = document.querySelector("#savedCount");
 // Store saved treatment IDs
 let savedServices = [];
 
+
 // Display all treatment cards
 function displayServices() {
     if (serviceList) {
         serviceList.innerHTML = services.map(function(service) {
             return `
-                <article class="card">
-                    <img src="${service.image}" alt="${service.title}">
+                <div class="col-12 md:col-6 lg:col-3">
+                    <article class="card">
+                        <img src="${service.image}" alt="${service.title}">
 
-                    <div class="card-body">
-                    <h3 class="card-title">${service.title}</h3>
+                        <div class="card-body">
+                            <h3 class="card-title">${service.title}</h3>
 
-                    <p class="card-description">${service.description}</p>
+                            <p class="card-description">${service.description}</p>
 
-                    <div class="card-info">
+                            <div class="card-info">
+                                <span>${service.duration}</span>
+                                <strong>$${service.price}</strong>
+                            </div>
 
-                    <span>${service.duration}</span>
+                            <div class="card-actions">
+                                <a href="detail.html" class="btn">Details</a>
 
-                    <strong>$${service.price}</strong>
-                    </div>
-                    
-                        <div class="card-actions">
-                            <a href="detail.html" class="btn">Details</a>
-
-                            <button type="button"
-                                class="save-btn"
-                                data-id="${service.id}"
-                                aria-pressed="false"
-                                aria-label="Save ${service.title}">
-                                ♡
-                            </button>
+                                <button type="button"
+                                    class="save-btn"
+                                    data-id="${service.id}"
+                                    aria-pressed="false"
+                                    aria-label="Save ${service.title}">
+                                    ♡
+                                </button>
+                            </div>
                         </div>
-                    </div>
-                </article>
+                    </article>
+                </div>
             `;
         }).join("");
     }
 }
+
 
 // Update the saved treatments counter
 function updateSavedCount() {

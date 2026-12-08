@@ -211,20 +211,28 @@ img {
 
 /* Treatment cards layout */
 #serviceList {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 18px;
-    justify-items: center;
+    gap: 18px 0;
 }
 
-/* Individual cards */
 #serviceList .card {
     width: 100%;
-    max-width: 170px;
+    max-width: 210px;
+    height: 100%;
+    min-height: 330px;
     border: none;
     border-radius: 0;
     background-color: var(--white);
     overflow: hidden;
+}
+
+#serviceList .card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+#serviceList .card-actions {
+    margin-top: auto;
 }
 
 #serviceList .card img {
@@ -542,12 +550,20 @@ html[data-bs-theme="dark"] footer {
     margin: 0;
 }
 
-/* Main content and sidebar */
 .detail-layout {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 35px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.detail-layout > .row {
     align-items: start;
+}
+
+.detail-sidebar {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding-left: 25px;
 }
 
 /* Left column */
