@@ -490,7 +490,9 @@ html[data-bs-theme="dark"] #serviceList .card {
     color: #FFFFFF !important;
 }
 
-html[data-bs-theme="dark"] #serviceList .card-title {
+/* Change all card text to white in dark mode */
+html[data-bs-theme="dark"] #serviceList .card,
+html[data-bs-theme="dark"] #serviceList .card * {
     color: #FFFFFF !important;
 }
 
