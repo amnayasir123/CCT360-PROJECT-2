@@ -245,10 +245,7 @@ img {
     margin-bottom: 5px;
 }
 
-#serviceList .card-text {
-    color: var(--espresso);
-    font-size: 10px;
-}
+
 
 #serviceList .btn {
     background-color: var(--taupe);
@@ -275,8 +272,7 @@ footer {
     font-size: 9px;
 }
 
-footer h2,
-footer h3 {
+footer h2 {
     font-size: 12px;
     margin-bottom: 5px;
 }
