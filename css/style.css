@@ -1,0 +1,509 @@
+
+/* =================================
+   AYK LUX & RELAX
+   Main Stylesheet
+================================= */
+
+/* COLOUR VARIABLES */
+:root {
+    --espresso: #403A33;
+    --taupe: #A99A85;
+    --white: #FFFFFF;
+    --sand: #DED2C2;
+}
+
+/* GENERAL STYLES */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--white);
+    color: var(--espresso);
+    font-family: Arial, sans-serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
+.navbar {
+    background-color: var(--espresso);
+    padding: 16px 25px;
+}
+
+.navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.navbar-brand {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.navbar-brand span {
+    display: block;
+    font-size: 7px;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: auto;
+}
+
+.nav-links a,
+.mobile-menu a {
+    color: var(--white);
+    text-decoration: none;
+    font-family: cursive;
+    font-size: 18px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--sand);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: 20px;
+}
+
+.nav-actions button {
+    background-color: var(--taupe);
+    color: var(--espresso);
+    border: none;
+    border-radius: 50%;
+    padding: 10px 14px;
+    cursor: pointer;
+}
+
+#savedCount {
+    background-color: var(--taupe);
+    color: var(--espresso);
+    border-radius: 25px;
+    padding: 8px 16px;
+    font-size: 11px;
+}
+
+#menuBtn {
+    display: none;
+    background-color: var(--taupe);
+    color: var(--espresso);
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.mobile-menu {
+    display: none;
+}
+
+/* =================================
+   HOMEPAGE HERO IMAGE
+================================= */
+
+.hero-image {
+    width: 100%;
+    height: 260px;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 70%;
+}
+
+
+
+/* =================================
+   HOMEPAGE WELCOME STRIP
+================================= */
+
+.welcome-strip {
+    background-color: var(--taupe);
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.welcome-text h1 {
+    color: var(--espresso);
+    font-size: 10px;
+    font-weight: bold;
+    margin: 0 0 4px;
+}
+
+.welcome-text h2 {
+    color: var(--espresso);
+    font-family: cursive;
+    font-size: 18px;
+    margin: 0 0 4px;
+}
+
+.welcome-text p {
+    color: var(--espresso);
+    font-size: 10px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: var(--espresso);
+    color: var(--white);
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 14px;
+    font-family: cursive;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.hero-btn:hover {
+    background-color: #302B26;
+    color: var(--white);
+}
+
+/* =================================
+   HOMEPAGE TREATMENTS SECTION
+================================= */
+
+#services {
+    background-color: var(--sand);
+    padding: 25px 0 15px;
+}
+
+#services .container {
+    max-width: 1200px;
+}
+
+#services h2 {
+    color: var(--espresso);
+    text-align: center;
+    font-family: cursive;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+/* Treatment cards layout */
+#serviceList {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    justify-items: center;
+}
+
+/* Individual cards */
+#serviceList .card {
+    width: 100%;
+    max-width: 170px;
+    border: none;
+    border-radius: 0;
+    background-color: var(--white);
+    overflow: hidden;
+}
+
+#serviceList .card img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+#serviceList .card-body {
+    padding: 6px;
+}
+
+#serviceList .card-title {
+    color: var(--espresso);
+    font-size: 11px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+#serviceList .card-text {
+    color: var(--espresso);
+    font-size: 10px;
+}
+
+#serviceList .btn {
+    background-color: var(--taupe);
+    color: var(--white);
+    border: none;
+    border-radius: 15px;
+    font-size: 9px;
+    padding: 4px 10px;
+}
+
+#serviceList button {
+    cursor: pointer;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background-color: var(--espresso);
+    color: var(--white);
+    text-align: center;
+    padding: 12px;
+    font-size: 9px;
+}
+
+footer h2,
+footer h3 {
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+footer p {
+    margin: 2px 0;
+}
+
+footer a {
+    color: var(--white);
+    text-decoration: none;
+}
+
+/* =================================
+   BUTTONS AND KEYBOARD FOCUS
+================================= */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 2px solid var(--taupe);
+    outline-offset: 3px;
+}
+
+/* =================================
+   MOBILE LAYOUT
+================================= */
+
+@media (max-width: 767px) {
+
+    /* Navigation */
+    .navbar {
+        padding: 10px;
+    }
+
+    .navbar .container {
+        gap: 8px;
+    }
+
+    .navbar-brand {
+        font-size: 10px;
+    }
+
+    .navbar-brand span {
+        font-size: 6px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-actions {
+        gap: 5px;
+    }
+
+    .nav-actions button {
+        padding: 6px 9px;
+        font-size: 10px;
+    }
+
+    #savedCount {
+        padding: 5px 8px;
+        font-size: 8px;
+    }
+
+    #menuBtn {
+        display: block;
+        font-size: 10px;
+    }
+
+    .mobile-menu:not([hidden]) {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+        padding: 10px 0;
+    }
+
+    .mobile-menu a {
+        font-size: 12px;
+    }
+
+    /* Hero image */
+    .hero-image {
+        height: 125px;
+    }
+
+    /* Welcome strip */
+    .welcome-strip {
+        display: block;
+        padding: 10px 12px;
+    }
+
+    .welcome-text h1 {
+        font-size: 8px;
+    }
+
+    .welcome-text h2 {
+        font-size: 15px;
+    }
+
+    .welcome-text p {
+        font-size: 8px;
+    }
+
+    .hero-btn {
+        padding: 5px 12px;
+        font-size: 9px;
+        margin-top: 5px;
+    }
+
+    /* Treatment cards */
+    #services {
+        padding: 15px 0;
+    }
+
+    #services h2 {
+        font-size: 19px;
+        margin-bottom: 12px;
+    }
+
+    #serviceList {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    #serviceList .card {
+        max-width: 120px;
+    }
+
+    #serviceList .card img {
+        height: 65px;
+    }
+
+    #serviceList .card-body {
+        padding: 4px;
+    }
+
+    #serviceList .card-title {
+        font-size: 8px;
+    }
+
+    #serviceList .btn {
+        font-size: 7px;
+        padding: 3px 7px;
+    }
+
+    footer {
+        padding: 10px;
+        font-size: 7px;
+    }
+}
+
+
+/* Treatment card buttons */
+.card-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.save-btn {
+    background-color: var(--white);
+    color: var(--espresso);
+    border: 1px solid var(--taupe);
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.save-btn.is-saved {
+    color: #A33A3A;
+}
+
+.save-btn:hover {
+    background-color: var(--sand);
+}
+
+
+
+/* =================================
+   DARK MODE
+================================= */
+
+html[data-bs-theme="dark"] body {
+    background-color: #25221F !important;
+    color: #FFFFFF !important;
+}
+
+html[data-bs-theme="dark"] #services {
+    background-color: #302B26 !important;
+}
+
+html[data-bs-theme="dark"] #services h2 {
+    color: #DED2C2 !important;
+}
+
+html[data-bs-theme="dark"] .welcome-strip {
+    background-color: #51483F !important;
+}
+
+html[data-bs-theme="dark"] .welcome-text h1,
+html[data-bs-theme="dark"] .welcome-text h2,
+html[data-bs-theme="dark"] .welcome-text p {
+    color: #FFFFFF !important;
+}
+
+html[data-bs-theme="dark"] #serviceList .card {
+    background-color: #403A33 !important;
+    color: #FFFFFF !important;
+}
+
+html[data-bs-theme="dark"] #serviceList .card-title {
+    color: #FFFFFF !important;
+}
+
+html[data-bs-theme="dark"] .save-btn {
+    background-color: #403A33 !important;
+    color: #FFFFFF !important;
+}
+
+html[data-bs-theme="dark"] footer {
+    background-color: #171513 !important;
+    color: #FFFFFF !important;
+}

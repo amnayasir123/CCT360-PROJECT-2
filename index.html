@@ -20,20 +20,85 @@
 
 <body>
 
-    <!-- Navigation will go here -->
+
+<!-- Main navigation -->
+<header>
+    <nav class="navbar">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                AYK LUX & RELAX
+                <span>THE ART OF UNWINDING</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html" class="active" aria-current="page">Home</a>
+                <a href="detail.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+           <button type="button" id="themeBtn"
+            aria-label="Toggle dark mode"
+            aria-pressed="false">
+         ☾ Dark mode
+        </button>
+
+                <span id="savedCount" role="status">
+                    Saved: 0
+                </span>
+            </div>
+
+            <button type="button" id="menuBtn"
+                aria-expanded="false"
+                aria-controls="mobileMenu">
+                Menu
+            </button>
+
+            <div id="mobileMenu" class="mobile-menu" hidden>
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="detail.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+        </div>
+    </nav>
+</header>
 
 
     <!-- Main content -->
     <main>
 
-        <!-- Hero section will go here -->
+
+<!-- Hero image -->
+<section class="hero-image">
+    <img src="images/indexpic.jpg"
+         alt="Peaceful luxury spa room with a massage bed overlooking a garden">
+</section>
+
+<!-- Welcome text strip -->
+<section class="welcome-strip">
+    <div class="welcome-text">
+        <h1>YOUR MOMENT OF TRANQUILITY</h1>
+        <h2>Relax. Rejuvenate. Rediscover You.</h2>
+        <p>
+            Discover a collection of treatments designed to help you
+            slow down, recharge, and feel your best.
+        </p>
+    </div>
+
+    <a href="detail.html" class="hero-btn">
+        Explore Our Services
+    </a>
+</section>
+
+
 
 
         <!-- Services section -->
         <section id="services">
             <div class="container">
-                <h1>Discover Our Treatments</h1>
-
+                <h2>Discover Our Treatments</h2>
                 <!-- JavaScript will render the service cards here -->
                 <div class="row" id="serviceList">
                     
@@ -44,8 +109,13 @@
     </main>
 
 
-    <!-- Footer will go here -->
-
+<!-- Footer -->
+<footer>
+    <h2>AYK LUX & RELAX</h2>
+    <p>Your space to relax, recharge, and reconnect.</p>
+    <p>Home · Services · Contact</p>
+    <p>© 2026 AYK LUX & RELAX</p>
+</footer>
 
     <!-- Bootstrap JavaScript -->
     <script src="js/bootstrap.bundle.min.js"></script>
