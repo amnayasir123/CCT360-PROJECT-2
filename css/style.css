@@ -1019,7 +1019,68 @@ main {
     font-size: 16px;
 }
 
-/* Hide the drawer until it is opened */
-dialog.drawer:not([open]) {
-    display: none;
+
+
+
+/* NAVBAR DRAWER STYLING */
+
+/* Desktop navbar arrangement */
+@media (min-width: 768px) {
+    .navbar .container {
+        display: flex;
+        align-items: center;
+        flex-wrap: nowrap;
+    }
+
+    .navbar-brand {
+        margin-right: auto;
+    }
+
+    dialog.drawer {
+        order: 2;
+        position: static;
+        margin: 0;
+        padding: 0;
+        border: none;
+        background: transparent;
+        color: var(--white);
+        max-width: none;
+        max-height: none;
+        overflow: visible;
+    }
+
+    .drawer-header {
+        display: none;
+    }
+
+    .drawer-body {
+        padding: 0;
+    }
+
+    .drawer .navbar-nav {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .drawer .nav-link {
+        color: var(--white);
+        font-family: "March Script", cursive;
+        font-size: 22px;
+        text-decoration: none;
+    }
+
+    .drawer .nav-link.active,
+    .drawer .nav-link:hover {
+        color: var(--sand);
+    }
+
+    .nav-actions {
+        order: 3;
+        margin-left: 25px;
+    }
+
+    .navbar-toggler {
+        display: none;
+    }
 }
