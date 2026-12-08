@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en" data-bs-theme="light">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -17,7 +18,7 @@
 
 <body>
 
-<!-- Navigation -->
+<!-- NAVBAR -->
 <header>
     <nav class="navbar md:navbar-expand">
         <div class="container">
@@ -75,7 +76,7 @@
     </nav>
 </header>
 
-<!-- Main content -->
+<!-- MAIN CONTENT -->
 <main class="detail-page">
 
     <section class="detail-heading">
@@ -89,6 +90,7 @@
 
             <!-- LEFT COLUMN -->
             <div class="col-12 lg:col-8">
+
                 <div class="detail-main">
 
                     <img
@@ -111,37 +113,30 @@
                         comfort in mind.
                     </p>
 
+                    <!-- FAQ ACCORDION -->
                     <h3 class="faq-heading">Frequently Asked Questions</h3>
 
-                    <div class="faq-item">
-                        <button type="button" class="faq-question"
-                            aria-expanded="false">
-                            What should I expect?
-                            <span>+</span>
-                        </button>
+                    <div class="accordion">
 
-                        <div class="faq-answer" hidden>
+                        <details class="accordion-item">
+                            <summary>What should I expect?</summary>
+
                             <p>
                                 Enjoy a peaceful and relaxing spa experience
                                 in a comfortable environment. Our treatments
                                 are designed to help you unwind and feel refreshed.
                             </p>
-                        </div>
-                    </div>
+                        </details>
 
-                    <div class="faq-item">
-                        <button type="button" class="faq-question"
-                            aria-expanded="false">
-                            How do I book a treatment?
-                            <span>+</span>
-                        </button>
+                        <details class="accordion-item">
+                            <summary>How do I book a treatment?</summary>
 
-                        <div class="faq-answer" hidden>
                             <p>
                                 Contact us through our Contact page or call
                                 123-456-7890 for information about our treatments.
                             </p>
-                        </div>
+                        </details>
+
                     </div>
 
                 </div>
@@ -149,6 +144,7 @@
 
             <!-- RIGHT COLUMN -->
             <div class="col-12 lg:col-4">
+
                 <aside class="detail-sidebar">
 
                     <div class="treatment-details">
@@ -203,7 +199,7 @@
 
 </main>
 
-<!-- Footer -->
+<!-- FOOTER -->
 <footer>
     <h2>AYK LUX & RELAX</h2>
     <p>Your space to relax, recharge, and reconnect.</p>
@@ -213,4 +209,3 @@
 
 </body>
 </html>
-

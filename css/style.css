@@ -60,25 +60,7 @@ img {
     text-align: center;
 }
 
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    margin-left: auto;
-}
 
-.nav-links a,
-.mobile-menu a {
-    color: var(--white);
-    text-decoration: none;
-    font-family: cursive;
-    font-size: 18px;
-}
-
-.nav-links a:hover,
-.nav-links a.active {
-    color: var(--sand);
-}
 
 .nav-actions {
     display: flex;
@@ -104,19 +86,7 @@ img {
     font-size: 11px;
 }
 
-#menuBtn {
-    display: none;
-    background-color: var(--taupe);
-    color: var(--espresso);
-    border: none;
-    border-radius: 5px;
-    padding: 8px 12px;
-    cursor: pointer;
-}
 
-.mobile-menu {
-    display: none;
-}
 
 /* =================================
    HOMEPAGE HERO IMAGE
@@ -330,9 +300,7 @@ select:focus-visible {
         font-size: 6px;
     }
 
-    .nav-links {
-        display: none;
-    }
+  
 
     .nav-actions {
         gap: 5px;
@@ -348,22 +316,8 @@ select:focus-visible {
         font-size: 8px;
     }
 
-    #menuBtn {
-        display: block;
-        font-size: 10px;
-    }
 
-    .mobile-menu:not([hidden]) {
-        display: flex;
-        width: 100%;
-        justify-content: center;
-        gap: 15px;
-        padding: 10px 0;
-    }
-
-    .mobile-menu a {
-        font-size: 12px;
-    }
+  
 
     /* Hero image */
     .hero-image {
@@ -600,49 +554,9 @@ html[data-bs-theme="dark"] footer {
     margin-top: 12px;
 }
 
-/* FAQ questions */
-.faq-item {
-    background-color: var(--sand);
-    border-radius: 20px;
-    margin: 12px 0;
-    max-width: 430px;
-    overflow: hidden;
-}
 
-.faq-question {
-    width: 100%;
-    background: none;
-    border: none;
-    padding: 16px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    text-align: left;
-    font-size: 16px;
-    font-weight: bold;
-    color: #000000;
-    cursor: pointer;
-}
 
-.faq-question span {
-    font-size: 23px;
-}
 
-.faq-answer {
-    padding: 0 16px 12px;
-}
-
-.faq-answer p {
-    margin: 0;
-}
-
-/* Right column */
-.detail-sidebar {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
-    padding-top: 0;
-}
 
 .treatment-details {
     background-color: var(--sand);
@@ -731,11 +645,9 @@ html[data-bs-theme="dark"] footer {
         margin-top: 2px;
     }
 
-    .detail-layout {
-        grid-template-columns: 1fr;
-        gap: 15px;
-        padding: 0 15px;
-    }
+ .detail-layout {
+    padding: 0 15px;
+}
 
     .detail-image {
         max-width: 100%;
@@ -754,14 +666,8 @@ html[data-bs-theme="dark"] footer {
         font-size: 13px;
     }
 
-    .faq-item {
-        max-width: 100%;
-    }
+   
 
-    .faq-question {
-        font-size: 13px;
-        padding: 12px;
-    }
 
     .detail-sidebar {
         gap: 12px;
@@ -1101,4 +1007,88 @@ main {
     .navbar-toggler {
         display: none;
     }
+}
+/* FAQ accordion styling */
+.accordion {
+    max-width: 100%;
+}
+
+.accordion-item {
+    background-color: var(--sand);
+    border: none;
+    border-radius: 25px;
+    margin: 12px 0;
+    padding: 16px 20px;
+}
+
+.accordion-item summary {
+    font-size: 16px;
+    font-weight: bold;
+    color: #000000;
+    cursor: pointer;
+    padding: 4px 0;
+}
+
+.accordion-item p {
+    color: var(--espresso);
+    margin: 15px 0 0;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+/* DETAIL PAGE DARK MODE */
+
+html[data-bs-theme="dark"] .detail-page {
+    background-color: #25221F;
+    color: #FFFFFF;
+}
+
+html[data-bs-theme="dark"] .detail-heading h1,
+html[data-bs-theme="dark"] .detail-heading p,
+html[data-bs-theme="dark"] .detail-main h2,
+html[data-bs-theme="dark"] .detail-main h3,
+html[data-bs-theme="dark"] .detail-main p,
+html[data-bs-theme="dark"] .key-benefits h3,
+html[data-bs-theme="dark"] .key-benefits ul {
+    color: #FFFFFF;
+}
+
+html[data-bs-theme="dark"] .accordion-item {
+    background-color: #403A33;
+}
+
+html[data-bs-theme="dark"] .accordion-item summary,
+html[data-bs-theme="dark"] .accordion-item p {
+    color: #FFFFFF;
+}
+
+html[data-bs-theme="dark"] .treatment-details {
+    background-color: #51483F;
+}
+
+html[data-bs-theme="dark"] .treatment-details h3,
+html[data-bs-theme="dark"] .treatment-details p {
+    color: #FFFFFF;
+}
+
+/* CONTACT PAGE DARK MODE */
+
+html[data-bs-theme="dark"] .contact-page {
+    background-color: #25221F;
+}
+
+html[data-bs-theme="dark"] .contact-heading h1,
+html[data-bs-theme="dark"] .contact-heading p {
+    color: #FFFFFF;
+}
+
+html[data-bs-theme="dark"] .contact-container {
+    background-color: #51483F;
+}
+
+html[data-bs-theme="dark"] .form-field label,
+html[data-bs-theme="dark"] .consent-field label,
+html[data-bs-theme="dark"] .char-count,
+html[data-bs-theme="dark"] #formFeedback {
+    color: #FFFFFF;
 }
