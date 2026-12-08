@@ -129,3 +129,87 @@ const menuBtn = document.querySelector("#menuBtn");
 if (menuBtn) {
     menuBtn.addEventListener("click", toggleMenu);
 }
+
+
+
+// Open and close FAQ answers
+function toggleFAQ(event) {
+    const faqButton = event.currentTarget;
+    const faqAnswer = faqButton.nextElementSibling;
+    const faqIcon = faqButton.querySelector("span");
+
+    if (faqAnswer.hidden) {
+        faqAnswer.hidden = false;
+        faqButton.setAttribute("aria-expanded", "true");
+        faqIcon.textContent = "−";
+    } else {
+        faqAnswer.hidden = true;
+        faqButton.setAttribute("aria-expanded", "false");
+        faqIcon.textContent = "+";
+    }
+}
+
+// Listen for clicks on FAQ questions
+const faqQuestions = document.querySelectorAll(".faq-question");
+
+faqQuestions.forEach(function(button) {
+    button.addEventListener("click", toggleFAQ);
+});
+
+
+// Find the contact form elements
+const contactForm = document.querySelector("#contactForm");
+const messageInput = document.querySelector("#message");
+const charCount = document.querySelector("#charCount");
+const formFeedback = document.querySelector("#formFeedback");
+
+// Update the message character counter
+function updateCharCount() {
+    if (messageInput && charCount) {
+        charCount.textContent =
+            messageInput.value.length + "/300 characters";
+    }
+}
+
+// Validate the contact form
+function validateContactForm(event) {
+    event.preventDefault();
+
+    const firstName = document.querySelector("#firstName");
+    const lastName = document.querySelector("#lastName");
+    const email = document.querySelector("#email");
+    const topic = document.querySelector("#topic");
+    const consent = document.querySelector("#consent");
+
+    if (
+        firstName.value.trim() === "" ||
+        lastName.value.trim() === "" ||
+        email.value.trim() === "" ||
+        !email.validity.valid ||
+        topic.value === "" ||
+        messageInput.value.trim().length < 10 ||
+        !consent.checked
+    ) {
+        formFeedback.textContent =
+            "Please complete all fields correctly. Your message must be at least 10 characters.";
+    } else {
+        formFeedback.textContent =
+            "Thank you! Your message has been submitted.";
+
+        contactForm.reset();
+        updateCharCount();
+    }
+}
+
+// Listen for changes in the message box
+if (messageInput) {
+    messageInput.addEventListener("input", updateCharCount);
+}
+
+// Listen for contact form submission
+if (contactForm) {
+    contactForm.addEventListener("submit", validateContactForm);
+}
+
+// Display the starting character count
+updateCharCount();

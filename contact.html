@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AYK LUX & RELAX | Contact</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                AYK LUX & RELAX
+                <span>THE ART OF UNWINDING</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="detail.html">Services</a>
+                <a href="contact.html" class="active" aria-current="page">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <button type="button" id="themeBtn"
+                    aria-label="Toggle dark mode"
+                    aria-pressed="false">
+                    ☾ Dark mode
+                </button>
+
+                <span id="savedCount" role="status">Saved: 0</span>
+            </div>
+
+            <button type="button" id="menuBtn"
+                aria-expanded="false"
+                aria-controls="mobileMenu">
+                Menu
+            </button>
+
+            <div id="mobileMenu" class="mobile-menu" hidden>
+                <a href="index.html">Home</a>
+                <a href="detail.html">Services</a>
+                <a href="contact.html" aria-current="page">Contact</a>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+<main class="contact-page">
+
+    <section class="contact-heading">
+        <h1>Contact Us</h1>
+        <p>We'd love to hear from you. Send us a message below!</p>
+    </section>
+
+    <section class="contact-container">
+
+        <form id="contactForm" novalidate>
+
+            <!-- First and Last Name -->
+            <div class="name-fields">
+
+                <div class="form-field">
+                    <label for="firstName">First Name</label>
+                    <input type="text" id="firstName"
+                        name="firstName" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="lastName">Last Name</label>
+                    <input type="text" id="lastName"
+                        name="lastName" required>
+                </div>
+
+            </div>
+
+            <!-- Email -->
+            <div class="form-field">
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                    name="email" required>
+            </div>
+
+            <!-- Topic -->
+            <div class="form-field">
+                <label for="topic">Topic</label>
+
+                <select id="topic" name="topic" required>
+                    <option value="">Select a topic</option>
+                    <option value="Treatments">Treatments</option>
+                    <option value="Bookings">Bookings</option>
+                    <option value="General Inquiry">General Inquiry</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <!-- Inquiry -->
+            <div class="form-field">
+                <label for="message">Inquiry</label>
+
+                <textarea id="message" name="message"
+                    maxlength="300" rows="5" required></textarea>
+            </div>
+
+            <!-- Consent, Submit Button and Character Counter -->
+            <div class="contact-bottom-row">
+
+                <div class="consent-field">
+                    <input type="checkbox" id="consent"
+                        name="consent" required>
+
+                    <label for="consent">
+                        I consent to being contacted.
+                    </label>
+                </div>
+
+                <button type="submit" class="contact-submit">
+                    Send Message
+                </button>
+
+                <p id="charCount" class="char-count">
+                    0/300 characters
+                </p>
+
+            </div>
+
+            <p id="formFeedback" role="status"
+                aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer>
+    <h2>AYK LUX & RELAX</h2>
+    <p>Your space to relax, recharge, and reconnect.</p>
+    <p>Home · Services · Contact</p>
+    <p>© 2026 AYK LUX & RELAX</p>
+</footer>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
