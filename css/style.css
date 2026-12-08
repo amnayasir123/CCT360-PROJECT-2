@@ -1018,3 +1018,8 @@ main {
 .card-info strong {
     font-size: 16px;
 }
+
+/* Hide the drawer until it is opened */
+dialog.drawer:not([open]) {
+    display: none;
+}
