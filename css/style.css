@@ -1,10 +1,7 @@
 
-/* =================================
-   AYK LUX & RELAX
-   Main Stylesheet
-================================= */
+/*AYK LUX & RELAX */
 
-/* COLOUR VARIABLES */
+/* COLOURS */
 :root {
     --espresso: #403A33;
     --taupe: #A99A85;
@@ -16,7 +13,7 @@
     --bs-primary-rgb: 64, 58, 51;
 }
 
-/* GENERAL STYLES */
+
 * {
     box-sizing: border-box;
 }
@@ -32,9 +29,7 @@ img {
     max-width: 100%;
 }
 
-/* =================================
-   NAVIGATION BAR
-================================= */
+/*NAV BAR*/
 
 .navbar {
     background-color: var(--espresso);
@@ -92,9 +87,7 @@ img {
 
 
 
-/* =================================
-   HOMEPAGE HERO IMAGE
-================================= */
+/* HOMEPAGE HERO IMAGE*/
 
 .hero-image {
     width: 100%;
@@ -111,9 +104,7 @@ img {
 
 
 
-/* =================================
-   HOMEPAGE WELCOME STRIP
-================================= */
+/* HOMEPAGE WELCOME STRIP*/
 
 .welcome-strip {
     background-color: var(--taupe);
@@ -162,9 +153,7 @@ img {
     color: var(--white);
 }
 
-/* =================================
-   HOMEPAGE TREATMENTS SECTION
-================================= */
+/* HOMEPAGE TREATMENTS SECTION */
 
 #services {
     background-color: var(--sand);
@@ -242,9 +231,7 @@ img {
     cursor: pointer;
 }
 
-/* =================================
-   FOOTER
-================================= */
+/*FOOTER */
 
 footer {
     background-color: var(--espresso);
@@ -268,9 +255,7 @@ footer a {
     text-decoration: none;
 }
 
-/* =================================
-   BUTTONS AND KEYBOARD FOCUS
-================================= */
+/*   BUTTONS AND KEYBOARD FOCUS */
 
 button:focus-visible,
 a:focus-visible,
@@ -281,9 +266,7 @@ select:focus-visible {
     outline-offset: 3px;
 }
 
-/* =================================
-   MOBILE LAYOUT
-================================= */
+/*    MOBILE LAYOUT */
 
 @media (max-width: 767px) {
 
@@ -423,9 +406,7 @@ select:focus-visible {
 
 
 
-/* =================================
-   DARK MODE
-================================= */
+/* DARK MODE */
 
 html[data-bs-theme="dark"] body {
     background-color: #25221F !important;
@@ -474,9 +455,7 @@ html[data-bs-theme="dark"] footer {
 
 
 
-/* =================================
-   DETAIL PAGE
-================================= */
+/* DETAIL PAGE */
 
 .detail-page {
     background-color: var(--white);
@@ -708,9 +687,7 @@ html[data-bs-theme="dark"] footer {
 }
 
 
-/* =================================
-   CONTACT PAGE
-================================= */
+/* CONTACT PAGE */
 
 .contact-page {
     background-color: var(--white);
@@ -910,7 +887,6 @@ html[data-bs-theme="dark"] footer {
     }
 }
 
-/* Keep footer at the bottom of short pages */
 html,
 body {
     min-height: 100%;

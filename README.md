@@ -56,4 +56,4 @@ Images used throughout the website were sourced from online image resources (Goo
 
 
 ## AI Usage Statement
-ChatGPT was used as a supporting tool during the development process to assist with layout issues, understanding code, improving website functionality,and acted as a check-list. All code was reviewed and adapted as part of the project development process.
+ChatGPT was used as a supporting tool during the development process to assist with layout issues, understanding code, improving website functionality,and acted as a check-list. 
