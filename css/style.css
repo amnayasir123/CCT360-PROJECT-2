@@ -10,6 +10,10 @@
     --taupe: #A99A85;
     --white: #FFFFFF;
     --sand: #DED2C2;
+
+    /* Bootstrap theme colours */
+    --bs-primary: #403A33;
+    --bs-primary-rgb: 64, 58, 51;
 }
 
 /* GENERAL STYLES */
@@ -186,7 +190,7 @@ img {
 
 #serviceList .card {
     width: 100%;
-    max-width: 210px;
+    max-width: 100%;
     height: 100%;
     min-height: 330px;
     border: none;
@@ -359,13 +363,12 @@ select:focus-visible {
     }
 
     #serviceList {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 8px;
-    }
+    gap: 8px 0;
+}
 
     #serviceList .card {
-        max-width: 120px;
-    }
+    max-width: 100%;
+}
 
     #serviceList .card img {
         height: 65px;

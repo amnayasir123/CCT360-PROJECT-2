@@ -14,8 +14,8 @@ function displayServices() {
     if (serviceList) {
         serviceList.innerHTML = services.map(function(service) {
             return `
-                <div class="col-12 md:col-6 lg:col-3">
-                    <article class="card">
+                <div class="col-4 md:col-6 lg:col-3">                   
+                 <article class="card">
                         <img src="${service.image}" alt="${service.title}">
 
                         <div class="card-body">
